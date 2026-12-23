@@ -1,5 +1,8 @@
 # How Does Sleep Affect Exercise, Energy, and Diet?
 
+![Overview of nightly sleep windows with a heatmap of walk, energy, and eat](images/overview.png)
+*Two months of nightly sleep windows (top) with daily walk, energy, and diet levels (bottom).*
+
 A personal data visualization project tracking my own sleep, exercise, energy, and diet over two months, analyzed in Python (pandas, Matplotlib) in Google Colab.
 
 This project was originally intended to study the effects of exercise on sleep, diet, and energy. I chose it because during the semester I struggled to maintain healthy habits, and I was curious about which steps I could take to support my health next semester. Over time, I began to suspect that the driving factor was sleep, so the project shifted to answering a different question: **what effect does sleep have on diet, energy, and exercise?** I expected to find that most nights I wasn't getting enough sleep, and that this was affecting my diet, energy levels, and motivation to exercise.
@@ -55,7 +58,7 @@ Data were recorded in my notes app and transferred to Google Sheets every few da
 
 ## 1. Overview: Sleep Windows and Daily Habits
 
-![Overview of nightly sleep windows with a heatmap of walk, energy, and eat](images/overview.png)
+*The overview chart is shown at the top of this README.*
 
 ### Purpose
 This plot serves as an overview of the data, so the viewer can see both the overall trend and the finer details in one place.
